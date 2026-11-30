@@ -9,6 +9,7 @@ execute:
 
 format:
   revealjs:
+    theme: [default, styles.scss]
     slide-number: c
     menu:
       numbers: true
