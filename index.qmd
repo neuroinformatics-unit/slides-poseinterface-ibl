@@ -43,8 +43,8 @@ my-custom-stuff:
 :::
 
 
-::: {.incremental}
-- Should we adopt point trackers like [TAPIR](https://deepmind-tapir.github.io/) [@tapir_2023] or [CoTracker3](https://cotracker3.github.io/)?
+::: {.fragment fragment-index=1}
+- Should we adopt point trackers like [TAPIR](https://deepmind-tapir.github.io/) or [CoTracker3](https://cotracker3.github.io/)?
 - Which models perform better and in which scenarios?
 :::
 
