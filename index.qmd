@@ -5,7 +5,7 @@ author: Niko Sirmpilatze
 date: today
 format:
   revealjs:
-    footer: "IBL-NIU partnership catchup | 2026-12-01"
+    footer: "IBL-NIU partnership catch-up | 2026-12-01"
     smaller: true
 ---
 
@@ -96,11 +96,11 @@ Our **mission** and **roadmap** on [poseinterface.neuroinformatics.dev/about.htm
 - Hosted by the Allen at `s3://aind-benchmark-data/PoseMark`.
 - Seed with data from the 3 orgs.
 - Currently:
-  - 6 videos (totaling ~6.6 hours).
+  - 6 videos (totalling ~6.6 hours).
   - from 3 source datasets.
   - with 204 labelled frames.
 - Later: 
-  - solicit data contributions from wider community.
+  - solicit data contributions from the wider community.
 :::
 
 ::::
@@ -112,7 +112,7 @@ Our **mission** and **roadmap** on [poseinterface.neuroinformatics.dev/about.htm
 {{< fa circle-check >}} Already completed:
 
 - {{< fa book >}} A detailed [data specification](https://poseinterface.neuroinformatics.dev/posemark.html) for **PoseMark**.
-- {{< iconify material-icon-theme python >}} Utilities for [converting](https://poseinterface.neuroinformatics.dev/api_index.html#io) data from *DeepLabCut*, *SLEAP*, and *Lightning Pose* into the **PoseMark** format and for [extracting clips]((https://poseinterface.neuroinformatics.dev/api_index.html#clips)) from videos.
+- {{< iconify material-icon-theme python >}} Utilities for [converting](https://poseinterface.neuroinformatics.dev/api_index.html#io) data from *DeepLabCut*, *SLEAP*, and *Lightning Pose* into the **PoseMark** format and for [extracting clips](https://poseinterface.neuroinformatics.dev/api_index.html#clips) from videos.
 - {{< iconify material-icon-theme python >}} [Example notebooks](https://poseinterface.neuroinformatics.dev/auto_examples/index.html) walking through format conversion and clip extraction.
 :::
 
@@ -120,7 +120,7 @@ Our **mission** and **roadmap** on [poseinterface.neuroinformatics.dev/about.htm
 {{< fa hourglass-half >}} Working on:
 
 - {{< iconify material-icon-theme python >}} Utilities for contributing data with automatic validation.
-- {{< fa display >}} An [interface](https://movement.neuroinformatics.dev/latest/user_guide/gui.html#target-edit-tracked-data) for proof-reading clip predictions to generate ground truth.
+- {{< fa display >}} An [interface](https://movement.neuroinformatics.dev/latest/user_guide/gui.html#target-edit-tracked-data) for proofreading clip predictions to generate ground truth.
 :::
 
 
@@ -144,7 +144,7 @@ Our **mission** and **roadmap** on [poseinterface.neuroinformatics.dev/about.htm
 :::: {.columns}
 
 ::: {.column width="50%"}
-The **poseinterface** package should encapsulate the complexity, by providing:
+The **poseinterface** package should encapsulate the complexity by providing:
 
 ::: {.incremental}
 - {{< fa hourglass-half >}} Seamless environment management.
@@ -162,13 +162,13 @@ The **poseinterface** package should encapsulate the complexity, by providing:
 
 ## Next milestone
 
-[CV4Animls workshop](https://www.cv4animals.com) (CVPR): submission deadline **March 2027**.
+[CV4Animals workshop](https://www.cv4animals.com) (CVPR): submission deadline **March 2027**.
 
 **Proof-of-concept** for the utility of **PoseMark** and **poseinterface**.
 
 ::: {.fragment}
 - {{< fa database >}} **Data:** at least 1 freely-moving and 1 head-fixed mouse dataset.
-- {{< fa brain >}}**Models:** run 2 pose estimators and 2 point trackers.
+- {{< fa brain >}} **Models:** run 2 pose estimators and 2 point trackers.
 - {{< fa vial-circle-check >}} **Experiments:** how does video compression affect model performance?
 :::
 
