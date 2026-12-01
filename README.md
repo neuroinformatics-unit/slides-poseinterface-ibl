@@ -8,3 +8,7 @@ Apart from the NIU and the IBL Core, this project is also jointly led by the [Al
 IBl-NIU catchup dates:
 - 2026-12-01
 
+## Presentation template
+
+This presentation is made with [Quarto and RevealJS](https://quarto.org/docs/presentations/revealjs/)
+and was based on [this template](https://github.com/neuroinformatics-unit/quarto-presentation-template).
