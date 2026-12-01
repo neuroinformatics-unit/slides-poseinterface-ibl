@@ -20,7 +20,7 @@ my-custom-stuff:
 
 ## The challenge: choosing a model {.smaller}
 
-::: {layout="[[-5,42.5,-5, 42.5,-5],[-5,42.5,-5, 42.5,-5]]"}
+::: {layout="[[-6,41,-6,41,-6],[-6,41,-6,41,-6]]"}
 ![](img/pose_estimation.png)
 
 ![](img/pose_benchmark_freely-moving.png){.fragment fragment-index=2}
@@ -52,9 +52,98 @@ my-custom-stuff:
 [@tapir_2023; @cotracker3_2024]
 :::
 
-## Solution: community benchmarks {.smaller}
+## Our solution: poseinterface {.smaller}
+
+The **poseinterface** project exists to advance *pose estimation* and *point tracking* applications in *animal behaviour videos*. We aim to:
+
+::: {.incremental}
+- {{< fa database >}} Build **PoseMark**, an open benchmark corpus featuring annotated videos from multiple labs.
+- {{< iconify material-icon-theme python >}} Develop the **poseinterface Python package**, a general-purpose framework for running and evaluating models on PoseMark.
+- {{< iconify material-icon-theme pytorch >}} Provide **baseline models** trained on PoseMark.
+:::
+
+:::: {.fragment}
+::: {.callout-tip title="See also" appearance="simple"}
+Our **mission** and **roadmap** on [poseinterface.neuroinformatics.dev/about.html](https://poseinterface.neuroinformatics.dev/about.html)
+:::
+::::
+
+## Open benchmark corpus {.smaller}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+![](img/PoseMark.png)
+:::
+
+::: {.column width="50%" .fragment}
+{{< fa database >}} **PoseMark**
+
+- Start with data from 3 large orgs.
+- Develop data contribution model for the wider community
+- Hosted by the Allen at `s3://aind-benchmark-data/PoseMark`
+- Currently:
+  - 6 videos (totaling ~6.6 hours).
+  - from 3 source datasets.
+  - with 204 labelled frames.
+:::
+
+::::
+
+## Scaling up PoseMark {.smaller}
+
+::: {.fragment}
+
+Already completed:
+
+- {{< fa book >}} A detailed [data specification](https://poseinterface.neuroinformatics.dev/posemark.html) for **PoseMark**.
+- {{< iconify material-icon-theme python >}} Utilities for [converting](https://poseinterface.neuroinformatics.dev/api_index.html#io) data from *DeepLabCut*, *SLEAP*, and *Lightning Pose* into the **PoseMark** format and for [extracting clips]((https://poseinterface.neuroinformatics.dev/api_index.html#clips)) from videos.
+- {{< iconify material-icon-theme python >}} [Example notebooks](https://poseinterface.neuroinformatics.dev/auto_examples/index.html) walking through format conversion and clip extraction.
+:::
+
+::: {.fragment}
+Working on:
+
+- {{< iconify material-icon-theme python >}} Utilities for contributing data with automatic validation.
+- {{< fa display >}} An [interface](https://movement.neuroinformatics.dev/latest/user_guide/gui.html#target-edit-tracked-data) for proof-reading clip predictions to generate ground truth.
+:::
 
 
+## Running and evaluating models {.smaller}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+![](img/PoseMark.png)
+:::
+
+::: {.column width="50%" .fragment}
+![](img/model_benchmarking.png)
+:::
+
+::::
+
+
+## Current challenges {.smaller}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+The **poseinterface** package to encapsulate the complexity of
+running different models, by:
+
+- Handling environment setup and management.
+- Providing a common interface for model training and inference.
+- A standardised library of model evaluation metrics.
+:::
+
+::: {.column width="50%" .fragment}
+![](img/model_benchmarking.png)
+:::
+
+::::
+
+## Goals
 
 ## References {.smaller}
 
