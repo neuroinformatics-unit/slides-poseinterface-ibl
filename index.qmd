@@ -1,24 +1,38 @@
 ---
 title: poseinterface
-subtitle: A general-purpose framework for running and comparing behavioural video analysis tools.
+subtitle: "A general-purpose framework for running and comparing behavioural video analysis tools."
 author: Niko Sirmpilatze
 date: today
 format:
   revealjs:
     footer: "IBL-NIU partnership catchup | 2026-12-01"
-my-custom-stuff:
-   my-reuseable-variable: "I can use this wherever I want in the markdown, and change it in only once place :)"
+    smaller: true
 ---
 
-## Behavioural video analysis workflow {.smaller}
+## Who's involved?
 
-![](img/pose_estimation_is_central.png){fig-align="left" width="85%"}
 
-::: aside
-[Pose estimation plays a central role in modern computational neuroethology workflows.]{.fragment}
+[IBL-Core](https://iblcore.org)\
+Matt Whiteway
+
+[Neuroinformatics Unit (NIU), Sainsbury Wellcome Centre](https://neuroinformatics.dev)\
+Niko Sirmpilatze, Sofía Miñano, Chang Huan Lo, Adam Tyson
+
+[Allen Institute / Neural Dynamics (AIND)](https://www.allenneuraldynamics.org)\
+Sharmi Seshamani, Shailaja Akella, Hilda Azimi
+
+::: {.logo-row}
+![](img/ibl-core-logo.svg){height="140px"}
+![](img/SWC_Logo_4C_Blue.png){height="100px"}
+![](img/aind_logo.svg){.invert height="100px"}
 :::
 
-## The challenge: choosing a model {.smaller}
+## Behavioural video analysis workflow
+
+![Pose estimation plays a central role in modern computational neuroethology workflows.](img/pose_estimation_is_central.png){fig-align="center" height="500px"}
+
+
+## The challenge: choosing a model {.tight-figs}
 
 ::: {layout="[[-6,41,-6,41,-6],[-6,41,-6,41,-6]]"}
 ![](img/pose_estimation.png)
@@ -34,7 +48,7 @@ my-custom-stuff:
 [@mathis_deeplabcut_2018; @pereira_sleap_2022; @biderman_lightning_2024]
 :::
 
-## The challenge: emerging methods
+## What about emerging methods?
 
 ::: {layout="[[50,50]]"}
 ![Video from [TAPIR](https://deepmind-tapir.github.io/)](img/TAPIR-demo.mp4){controls="true"}
@@ -52,14 +66,14 @@ my-custom-stuff:
 [@tapir_2023; @cotracker3_2024]
 :::
 
-## Our solution: poseinterface {.smaller}
+## Our solution: poseinterface
 
-The **poseinterface** project exists to advance *pose estimation* and *point tracking* applications in *animal behaviour videos*. We aim to:
+The **poseinterface** project exists to advance pose estimation and point tracking applications in animal behaviour videos. We aim to:
 
 ::: {.incremental}
 - {{< fa database >}} Build **PoseMark**, an open benchmark corpus featuring annotated videos from multiple labs.
 - {{< iconify material-icon-theme python >}} Develop the **poseinterface Python package**, a general-purpose framework for running and evaluating models on PoseMark.
-- {{< iconify material-icon-theme pytorch >}} Provide **baseline models** trained on PoseMark.
+- {{< fa brain >}} Provide **baseline models** trained on PoseMark.
 :::
 
 :::: {.fragment}
@@ -68,33 +82,34 @@ Our **mission** and **roadmap** on [poseinterface.neuroinformatics.dev/about.htm
 :::
 ::::
 
-## Open benchmark corpus {.smaller}
+## Open benchmark corpus
 
 :::: {.columns}
 
 ::: {.column width="50%"}
-![](img/PoseMark.png)
+![](img/PoseMark.png){height="500px"}
 :::
 
 ::: {.column width="50%" .fragment}
 {{< fa database >}} **PoseMark**
 
-- Start with data from 3 large orgs.
-- Develop data contribution model for the wider community
-- Hosted by the Allen at `s3://aind-benchmark-data/PoseMark`
+- Hosted by the Allen at `s3://aind-benchmark-data/PoseMark`.
+- Seed with data from the 3 orgs.
 - Currently:
   - 6 videos (totaling ~6.6 hours).
   - from 3 source datasets.
   - with 204 labelled frames.
+- Later: 
+  - solicit data contributions from wider community.
 :::
 
 ::::
 
-## Scaling up PoseMark {.smaller}
+## Scaling up PoseMark
 
 ::: {.fragment}
 
-Already completed:
+{{< fa circle-check >}} Already completed:
 
 - {{< fa book >}} A detailed [data specification](https://poseinterface.neuroinformatics.dev/posemark.html) for **PoseMark**.
 - {{< iconify material-icon-theme python >}} Utilities for [converting](https://poseinterface.neuroinformatics.dev/api_index.html#io) data from *DeepLabCut*, *SLEAP*, and *Lightning Pose* into the **PoseMark** format and for [extracting clips]((https://poseinterface.neuroinformatics.dev/api_index.html#clips)) from videos.
@@ -102,50 +117,77 @@ Already completed:
 :::
 
 ::: {.fragment}
-Working on:
+{{< fa hourglass-half >}} Working on:
 
 - {{< iconify material-icon-theme python >}} Utilities for contributing data with automatic validation.
 - {{< fa display >}} An [interface](https://movement.neuroinformatics.dev/latest/user_guide/gui.html#target-edit-tracked-data) for proof-reading clip predictions to generate ground truth.
 :::
 
 
-## Running and evaluating models {.smaller}
+## Running and evaluating models
 
 :::: {.columns}
 
 ::: {.column width="50%"}
-![](img/PoseMark.png)
+![](img/PoseMark.png){height="500px"}
 :::
 
 ::: {.column width="50%" .fragment}
-![](img/model_benchmarking.png)
+![](img/model_benchmarking.png){height="500px"}
 :::
 
 ::::
 
 
-## Current challenges {.smaller}
+## How to run many models
 
 :::: {.columns}
 
 ::: {.column width="50%"}
-The **poseinterface** package to encapsulate the complexity of
-running different models, by:
+The **poseinterface** package should encapsulate the complexity, by providing:
 
-- Handling environment setup and management.
-- Providing a common interface for model training and inference.
+::: {.incremental}
+- {{< fa hourglass-half >}} Seamless environment management.
+- {{< fa hourglass-half >}} A common interface for model inference.
+- A common interface for model training.
 - A standardised library of model evaluation metrics.
 :::
+:::
 
-::: {.column width="50%" .fragment}
-![](img/model_benchmarking.png)
+::: {.column width="50%"}
+![](img/model_benchmarking.png){height="500px"}
 :::
 
 ::::
 
-## Goals
+## Next milestone
 
-## References {.smaller}
+[CV4Animls workshop](https://www.cv4animals.com) (CVPR): submission deadline **March 2027**.
+
+**Proof-of-concept** for the utility of **PoseMark** and **poseinterface**.
+
+::: {.fragment}
+- {{< fa database >}} **Data:** at least 1 freely-moving and 1 head-fixed mouse dataset.
+- {{< fa brain >}}**Models:** run 2 pose estimators and 2 point trackers.
+- {{< fa vial-circle-check >}} **Experiments:** how does video compression affect model performance?
+:::
+
+## Some longer-term goals
+
+::: {.incremental}
+- Hosting infrastructure/leaderboard for a benchmark competition.
+- Map keypoints to a shared ontology of mouse body parts, so we can train models across **PoseMark** datasets.
+- Support multi-animal, multi-camera datasets.
+:::
+
+## Links
+
+{{< fa globe >}} [poseinterface.neuroinformatics.dev](https://poseinterface.neuroinformatics.dev)
+
+{{< fa brands github >}} [neuroinformatics-unit/poseinterface](https://github.com/neuroinformatics-unit/poseinterface)
+
+
+## References
 
 ::: {#refs}
 :::

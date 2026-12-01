@@ -3,3 +3,19 @@
 .reveal p.caption {
   text-align: center;
 }
+
+.reveal .logo-row p {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+// AIND logo is white-on-transparent; invert it for light slides
+.reveal img.invert {
+  filter: invert(1);
+}
+
+// Drop paragraph margins around images in figure grids (saves vertical space)
+.reveal .tight-figs .quarto-layout-cell p {
+  margin: 0;
+}
